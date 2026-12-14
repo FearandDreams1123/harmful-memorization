@@ -1,0 +1,23 @@
+# Generated artefacts
+/candidate_solution/
+/results/
+/checkpoints/
+/merged/
+/training/data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+
+# Environments, editors, OS
+.venv/
+venv/
+env/
+.env
+.vscode/
+.idea/
+.DS_Store
